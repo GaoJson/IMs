@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tencentcloud-sdk-mcp": {
+      "command": "npx",
+      "args": ["-y", "@tencentcloud/sdk-mcp"]
+    }
+  }
+}
